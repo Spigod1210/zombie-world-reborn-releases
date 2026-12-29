@@ -19,6 +19,19 @@ Die Stadt ist gefallen, das Militär hat sich zurückgezogen, und die Infizierte
 - **3 sehr schwere Challenges:** Speedling-Sturm, Bossjagd und Eiserne Stellung, jede schaltet einen besonderen Charakter frei
 - **Mehrspieler:** Lobby mit Spielernamen für bis zu 6 Spieler
 
+## Systemvoraussetzungen
+
+| | Mindestens | Empfohlen |
+|---|---|---|
+| Betriebssystem | Windows 10 (64 Bit, Version 21H1) | Windows 11 (64 Bit) |
+| Prozessor | 4 Kerne, z. B. Intel Core i3 / AMD Ryzen 3 | 6 Kerne, z. B. Intel Core i5 / AMD Ryzen 5 |
+| Arbeitsspeicher | 8 GB | 16 GB |
+| Grafikkarte | DirectX 11, 2 GB, z. B. GTX 750 Ti | DirectX 11, 6 GB, z. B. GTX 1660 / RX 5600 |
+| Speicherplatz | 500 MB | 500 MB, SSD |
+| Netzwerk | nur für Mehrspieler und Updates | Breitband |
+
+Die Werte sind Schätzungen, das Spiel wurde noch nicht auf schwacher Hardware getestet. Ruckelt es, senke die Grafikeinstellungen unter **Einstellungen**.
+
 ## Installation
 
 1. Unter [Releases](https://github.com/Spigod1210/zombie-world-reborn-releases/releases/latest) die ZIP-Datei herunterladen.
