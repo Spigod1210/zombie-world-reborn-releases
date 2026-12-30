@@ -13,6 +13,7 @@ Die Stadt ist gefallen, das Militär hat sich zurückgezogen, und die Infizierte
 - **64 Charaktere in 8 Klassen:** Assassin, Tank, Support, Splash, Specialist, Builder, Assault und Summoner, jede mit eigener Spielweise
 - **Freischalten durch Kämpfen:** Jede Klasse zählt ihre eigenen Abschüsse
 - **Entwicklung:** 30 Level, 3 Evolutionsstufen und viele Upgrades
+- **Glutkiemer:** ab Welle 3 brechen Rudel dieser schnellen Schwarmkreaturen herein, springen dich an und speien Säure, der du ausweichen kannst
 - **Endlose Wellen:** alle 10 Wellen ein Boss, alle 50 Wellen ein besonders großer, mit 20 verschiedenen Bossen bis Welle 200
 - **Belohnungen und Erschwernisse:** Wähle nach Bossen deine Belohnung oder mach dir das Spiel für mehr Beute schwerer
 - **5 Schwierigkeitsgrade:** von Casual bis Nightmare, mit mehr Erfahrung auf den höheren
