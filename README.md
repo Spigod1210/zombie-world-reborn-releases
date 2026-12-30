@@ -68,6 +68,7 @@ Ein Spieler klickt auf **Spiel hosten**, die anderen tragen dessen IP-Adresse ei
 | Laufen | linke oder rechte Maustaste, WASD |
 | Fähigkeiten (aufs Mausziel) | Q, E, R oder Klick auf das Symbol |
 | Einheit auswählen | Linksklick |
+| Gegner gezielt angreifen (läuft in Reichweite) | Rechtsklick auf den Gegner |
 | Upgrades | 1–4, Kategorie mit 5 |
 | Evolution | C |
 | Barrikade / Turm | B / T |
