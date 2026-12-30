@@ -24,13 +24,29 @@ Die Stadt ist gefallen, das Militär hat sich zurückgezogen, und die Infizierte
 | | Mindestens | Empfohlen |
 |---|---|---|
 | Betriebssystem | Windows 10 (64 Bit, Version 21H1) | Windows 11 (64 Bit) |
-| Prozessor | 4 Kerne, z. B. Intel Core i3 / AMD Ryzen 3 | 6 Kerne, z. B. Intel Core i5 / AMD Ryzen 5 |
-| Arbeitsspeicher | 8 GB | 16 GB |
-| Grafikkarte | DirectX 11, 2 GB, z. B. GTX 750 Ti | DirectX 11, 6 GB, z. B. GTX 1660 / RX 5600 |
-| Speicherplatz | 500 MB | 500 MB, SSD |
+| Prozessor | 4 Threads, z. B. Intel Core i3 / AMD Ryzen 3 | 4 Kerne oder mehr, z. B. Intel Core i5 / AMD Ryzen 5 |
+| Arbeitsspeicher | 4 GB | 8 GB |
+| Grafikkarte | DirectX 11, 1 GB | DirectX 11, 2 GB oder mehr |
+| Speicherplatz | 500 MB | 500 MB |
 | Netzwerk | nur für Mehrspieler und Updates | Breitband |
 
-Die Werte sind Schätzungen, das Spiel wurde noch nicht auf schwacher Hardware getestet. Ruckelt es, senke die Grafikeinstellungen unter **Einstellungen**.
+### Gemessene Werte
+
+Testrechner: Intel Core i7-13700K, AMD Radeon RX 9060 XT, 64 GB RAM, Windows 11. Ein Kampf in Welle 60 mit rund 60 Gegnern, ein Spieler, 60 Sekunden, Bildrate nicht begrenzt.
+
+| Grafikstufe | Auflösung | Bilder/s (Mittel) | Bilder/s (langsamstes 1 %) | Grafikspeicher |
+|---|---|---|---|---|
+| Niedrig | 1920×1080 | 326 | 106 | 154 MB |
+| Mittel | 1920×1080 | 283 | 101 | 199 MB |
+| Hoch | 1920×1080 | 283 | 104 | 285 MB |
+| Ultra | 1920×1080 | 245 | 100 | 472 MB |
+| Hoch | 2560×1440 | 257 | 102 | 373 MB |
+| Niedrig, nur 4 Threads | 1920×1080 | 272 | 83 | 154 MB |
+| Hoch, nur 4 Threads | 1920×1080 | 225 | 68 | 255 MB |
+
+Das Spiel belegte rund 500 MB Arbeitsspeicher (bis 1,2 GB reserviert), nutzte im Schnitt weniger als 2 Prozessorkerne und brauchte etwa 5 Sekunden bis zur fertigen Spielwelt. Installiert ist es knapp 200 MB groß; ein Update braucht vorübergehend zusätzlichen Platz.
+
+Die Angaben unter „Mindestens“ und „Empfohlen“ sind daraus abgeleitet. Auf schwacher Hardware wurde das Spiel noch nicht getestet; eine ältere oder eingebaute Grafikeinheit ist deutlich langsamer als die Karte im Testrechner. Ruckelt es, senke die Grafikstufe unter **Einstellungen**.
 
 ## Installation
 
